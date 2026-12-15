@@ -3,13 +3,13 @@ window.LEETCODE_DATA = {
   "username": "Jay_Damani",
   "profileUrl": "https://leetcode.com/u/Jay_Damani/",
   "meta": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "estimated": false,
     "note": "Synced from LeetCode."
   },
   "solved": {
     "total": 241,
-    "totalQuestions": 4142,
+    "totalQuestions": 4143,
     "easy": {
       "solved": 116,
       "total": 980
@@ -20,7 +20,7 @@ window.LEETCODE_DATA = {
     },
     "hard": {
       "solved": 40,
-      "total": 1000
+      "total": 1001
     }
   },
   "badge": "50 Days Badge 2026",
