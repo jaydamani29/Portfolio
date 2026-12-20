@@ -3,24 +3,24 @@ window.LEETCODE_DATA = {
   "username": "Jay_Damani",
   "profileUrl": "https://leetcode.com/u/Jay_Damani/",
   "meta": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "estimated": false,
     "note": "Synced from LeetCode."
   },
   "solved": {
     "total": 241,
-    "totalQuestions": 4147,
+    "totalQuestions": 4151,
     "easy": {
       "solved": 116,
-      "total": 981
+      "total": 982
     },
     "medium": {
       "solved": 85,
-      "total": 2164
+      "total": 2166
     },
     "hard": {
       "solved": 40,
-      "total": 1002
+      "total": 1003
     }
   },
   "badge": "50 Days Badge 2026",
