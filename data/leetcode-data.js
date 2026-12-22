@@ -9,7 +9,7 @@ window.LEETCODE_DATA = {
   },
   "solved": {
     "total": 241,
-    "totalQuestions": 4151,
+    "totalQuestions": 4152,
     "easy": {
       "solved": 116,
       "total": 982
@@ -20,7 +20,7 @@ window.LEETCODE_DATA = {
     },
     "hard": {
       "solved": 40,
-      "total": 1003
+      "total": 1004
     }
   },
   "badge": "50 Days Badge 2026",
