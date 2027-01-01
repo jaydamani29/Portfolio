@@ -3,7 +3,7 @@ window.LEETCODE_DATA = {
   "username": "Jay_Damani",
   "profileUrl": "https://leetcode.com/u/Jay_Damani/",
   "meta": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "estimated": false,
     "note": "Synced from LeetCode."
   },
@@ -25,14 +25,6 @@ window.LEETCODE_DATA = {
   },
   "badge": "50 Days Badge 2026",
   "submissions": {
-    "2025-12-15": 6,
-    "2025-12-16": 4,
-    "2025-12-19": 2,
-    "2025-12-26": 14,
-    "2025-12-28": 2,
-    "2025-12-29": 4,
-    "2025-12-30": 9,
-    "2025-12-31": 2,
     "2026-01-01": 11,
     "2026-01-02": 11,
     "2026-01-03": 4,
